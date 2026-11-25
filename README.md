@@ -10,7 +10,7 @@
 章节测验、作业、考试及 AI 实践研讨接入 **DeepSeek 实时答题带解析**，拒绝老旧死题库。<br/>
 **新学习通号直赠 50 积分 · 免注册 · 免填 API Key · 电脑端开箱即用**
 
-[![官网与图文教程](https://img.shields.io/badge/官网与图文教程-xxt.491746.xyz-8a6412?style=for-the-badge)](https://xxt.491746.xyz/docs/)
+[![官网与图文教程](https://img.shields.io/badge/官网与图文教程-xxt.491746.xyz-8a6412?style=for-the-badge)](https://xxt.491746.xyz/docs/?utm_source=github&utm_medium=readme)
 [![Edge 商店（国内直连推荐）](https://img.shields.io/badge/Edge_扩展商店-国内直连推荐-0078d4?style=for-the-badge)](https://microsoftedge.microsoft.com/addons/detail/dhkohkpeengjjfjinjfehhpbjcmmgbli)
 [![Chrome 商店](https://img.shields.io/badge/Chrome_商店-一键添加-4285f4?style=for-the-badge)](https://chromewebstore.google.com/detail/pgipkhiooppbcieklphpgigddlbbbgdp)
 [![Firefox 商店](https://img.shields.io/badge/Firefox_商店-官方扩展-ff7139?style=for-the-badge)](https://addons.mozilla.org/zh-CN/firefox/addon/daniao-xuexitong/)
@@ -26,10 +26,10 @@
 
 | 渠道 | 安装入口 | 图文教程 |
 | :--- | :--- | :--- |
-| **Edge 扩展商店**（国内直连推荐） | [前往微软商店获取](https://microsoftedge.microsoft.com/addons/detail/dhkohkpeengjjfjinjfehhpbjcmmgbli) | [Edge 安装教程与排障](https://xxt.491746.xyz/docs/edge.html) |
-| **Chrome 商店** | [前往谷歌商店添加](https://chromewebstore.google.com/detail/pgipkhiooppbcieklphpgigddlbbbgdp) | [Chrome 安装教程](https://xxt.491746.xyz/docs/chrome.html) |
-| **Firefox 商店** | [前往火狐商店添加](https://addons.mozilla.org/zh-CN/firefox/addon/daniao-xuexitong/) | [Firefox 安装教程](https://xxt.491746.xyz/docs/firefox.html) |
-| **脚本猫 ScriptCat** | [前往脚本站安装](https://scriptcat.org/zh-CN/script-show-page/8814) | [学习通脚本使用指南](https://xxt.491746.xyz/docs/learningtong-guide.html) |
+| **Edge 扩展商店**（国内直连推荐） | [前往微软商店获取](https://microsoftedge.microsoft.com/addons/detail/dhkohkpeengjjfjinjfehhpbjcmmgbli) | [Edge 安装教程与排障](https://xxt.491746.xyz/docs/edge.html?utm_source=github&utm_medium=readme) |
+| **Chrome 商店** | [前往谷歌商店添加](https://chromewebstore.google.com/detail/pgipkhiooppbcieklphpgigddlbbbgdp) | [Chrome 安装教程](https://xxt.491746.xyz/docs/chrome.html?utm_source=github&utm_medium=readme) |
+| **Firefox 商店** | [前往火狐商店添加](https://addons.mozilla.org/zh-CN/firefox/addon/daniao-xuexitong/) | [Firefox 安装教程](https://xxt.491746.xyz/docs/firefox.html?utm_source=github&utm_medium=readme) |
+| **脚本猫 ScriptCat** | [前往脚本站安装](https://scriptcat.org/zh-CN/script-show-page/8814) | [学习通脚本使用指南](https://xxt.491746.xyz/docs/learningtong-guide.html?utm_source=github&utm_medium=readme) |
 
 ---
 
@@ -104,7 +104,7 @@
 ## 常见问题
 
 - **装好后没看到大鸟面板？**
-  请确认处于学习通课程或章节页面并刷新一次；如同时安装了其他刷课脚本请先关闭避免冲突。详细排查见 [Edge 教程常见问题区](https://xxt.491746.xyz/docs/edge.html#troubleshooting)。
+  请确认处于学习通课程或章节页面并刷新一次；如同时安装了其他刷课脚本请先关闭避免冲突。详细排查见 [Edge 教程常见问题区](https://xxt.491746.xyz/docs/edge.html?utm_source=github&utm_medium=readme#troubleshooting)。
 - **为什么建议默认保持 1× 挂机？**
   超星学习通会对高于 1× 的倍速进行风控检测并可能清空进度，日常挂机强烈建议保持默认 `1×` 并开启「后台挂机」。
 - **遇到问题如何反馈？**
@@ -116,5 +116,5 @@
 
 - 本工具仅支持电脑版 Chrome / Edge / Firefox 及脚本管理器，暂不支持手机或 iPad。
 - AI 与网页识别均可能出错，**不承诺成绩、通过率或平台结果**；重要作业与考试请务必开启答案解析并自行核对后再提交。
-- 使用 AI 功能时题目内容会发送至助手服务用于生成答案与解析，详见 [隐私政策](https://xxt.491746.xyz/docs/drip-learning-helper-privacy.html)。请遵守所在学校与学习平台规定。
+- 使用 AI 功能时题目内容会发送至助手服务用于生成答案与解析，详见 [隐私政策](https://xxt.491746.xyz/docs/drip-learning-helper-privacy.html?utm_source=github&utm_medium=readme)。请遵守所在学校与学习平台规定。
 - **版权声明**：本仓库仅作为「大鸟学习通助手」的公开介绍、更新日志与问题反馈门户，不包含产品源代码。软件本体及界面设计**保留所有权利（All Rights Reserved）**，禁止未经授权的二次开发、换壳打包或商业分发。
