@@ -2,13 +2,13 @@
 
 <img src="https://xxt.491746.xyz/assets/daniao-logo-256.png" alt="大鸟学习通助手" width="88" height="88" />
 
-# 大鸟学习通助手
+# 学习通（超星）刷课与 AI 答题助手 · 大鸟学习通助手
 
-**专做超星学习通 / 尔雅网页版学习辅助工具**
+**专做超星学习通 / 尔雅网页版自动刷课与学习辅助插件**
 
-视频与文档自动刷课、后台挂机、多门课程队列、工具箱课件下载与复习卷导出 **永久免费**；<br/>
+视频与文档 **1× 稳妥自动刷课**、后台挂机、多门课程队列、工具箱课件批量下载与复习卷导出 **永久免费**；<br/>
 章节测验、作业、考试及 AI 实践研讨接入 **DeepSeek 实时答题带解析**，拒绝老旧死题库。<br/>
-**新学习通号直赠 50 积分 · 免注册 · 免填 API Key · 电脑端开箱即用**
+**Edge 扩展商店国内直连一键安装 · 新号直赠 50 积分 · 免注册 · 免填 API Key**
 
 [![官网与图文教程](https://img.shields.io/badge/官网与图文教程-xxt.491746.xyz-8a6412?style=for-the-badge)](https://xxt.491746.xyz/docs/?utm_source=github&utm_medium=readme)
 [![Edge 商店（国内直连推荐）](https://img.shields.io/badge/Edge_扩展商店-国内直连推荐-0078d4?style=for-the-badge)](https://microsoftedge.microsoft.com/addons/detail/dhkohkpeengjjfjinjfehhpbjcmmgbli)
@@ -20,16 +20,35 @@
 
 ---
 
-## 官方安装渠道
+## 快速安装（1 分钟开箱即用）
 
 > 仅支持电脑版 **Edge / Chrome / Firefox** 及脚本管理器（脚本猫 / 篡改猴），**暂不支持手机或 iPad**。四渠道功能一致，同一学习通账号积分互通。
 
 | 渠道 | 安装入口 | 图文教程 |
 | :--- | :--- | :--- |
-| **Edge 扩展商店**（国内直连推荐） | [前往微软商店获取](https://microsoftedge.microsoft.com/addons/detail/dhkohkpeengjjfjinjfehhpbjcmmgbli) | [Edge 安装教程与排障](https://xxt.491746.xyz/docs/edge.html?utm_source=github&utm_medium=readme) |
+| **Edge 扩展商店**（Windows 国内直连推荐） | [前往微软商店获取](https://microsoftedge.microsoft.com/addons/detail/dhkohkpeengjjfjinjfehhpbjcmmgbli) | [Edge 安装教程与排障](https://xxt.491746.xyz/docs/edge.html?utm_source=github&utm_medium=readme) |
 | **Chrome 商店** | [前往谷歌商店添加](https://chromewebstore.google.com/detail/pgipkhiooppbcieklphpgigddlbbbgdp) | [Chrome 安装教程](https://xxt.491746.xyz/docs/chrome.html?utm_source=github&utm_medium=readme) |
 | **Firefox 商店** | [前往火狐商店添加](https://addons.mozilla.org/zh-CN/firefox/addon/daniao-xuexitong/) | [Firefox 安装教程](https://xxt.491746.xyz/docs/firefox.html?utm_source=github&utm_medium=readme) |
-| **脚本猫 ScriptCat** | [前往脚本站安装](https://scriptcat.org/zh-CN/script-show-page/8814) | [学习通脚本使用指南](https://xxt.491746.xyz/docs/learningtong-guide.html?utm_source=github&utm_medium=readme) |
+| **脚本猫 ScriptCat**（油猴/脚本版） | [前往脚本站安装](https://scriptcat.org/zh-CN/script-show-page/8814) | [学习通脚本使用指南](https://xxt.491746.xyz/docs/learningtong-guide.html?utm_source=github&utm_medium=readme) |
+
+### 三步上手（无需装油猴，无需自己申请 API Key）
+
+1. **安装扩展**：Windows 电脑推荐直接点击上方 **Edge 扩展商店** 链接，点「获取」一键装好（不想装扩展也可选脚本猫）。
+2. **打开课程页**：登录超星学习通网页端，进入任意课程首页或章节学习页，页面右侧会自动出现 **大鸟悬浮图标**。
+3. **开始挂机或答题**：点击「开始挂机」即可免费自动完成视频与文档任务点；需要做章节测验、作业或考试时，打开「AI 作答」即可实时生成答案与简短解析（支持只填不交）。
+
+---
+
+## 专题指南与排障文档
+
+遇到安装失败、面板不显示，或想了解刷课防检测与免费工具箱用法，可直接看对应文档：
+
+| 专题 | 文档入口 | 包含内容 |
+| :--- | :--- | :--- |
+| **安装与排障** | [docs/edge-install-faq.md](docs/edge-install-faq.md) | Edge / Chrome / Firefox 扩展安装、面板不显示排查、脚本版开启「允许用户脚本」 |
+| **刷课与 AI 答题** | [docs/autostudy-guide.md](docs/autostudy-guide.md) | 1× 稳妥挂机原理、后台保活、多门课程队列、暂停与恢复、AI 答题只填不交 |
+| **免费工具箱** | [docs/toolbox-guide.md](docs/toolbox-guide.md) | 课程 PDF/PPT/Word 课件一键批量下载、导出 Word/PDF 复习卷、解除禁止粘贴 |
+| **版本记录** | [CHANGELOG.md](CHANGELOG.md) | 近期重要功能与稳定性更新日志 |
 
 ---
 
@@ -101,14 +120,14 @@
 
 ---
 
-## 常见问题
+## 常见问题速查
 
 - **装好后没看到大鸟面板？**
-  请确认处于学习通课程或章节页面并刷新一次；如同时安装了其他刷课脚本请先关闭避免冲突。详细排查见 [Edge 教程常见问题区](https://xxt.491746.xyz/docs/edge.html?utm_source=github&utm_medium=readme#troubleshooting)。
+  请确认处于学习通课程或章节页面并刷新一次；如同时安装了其他刷课脚本请先关闭避免冲突。完整步骤见 [安装与排障指南](docs/edge-install-faq.md) 或 [官网 Edge 排障页](https://xxt.491746.xyz/docs/edge.html?utm_source=github&utm_medium=readme#troubleshooting)。
 - **为什么建议默认保持 1× 挂机？**
-  超星学习通会对高于 1× 的倍速进行风控检测并可能清空进度，日常挂机强烈建议保持默认 `1×` 并开启「后台挂机」。
-- **遇到问题如何反馈？**
-  可在本仓库提交 [Issue 反馈](../../issues/new/choose)，或直接点击助手面板底部「联系作者」。
+  超星学习通会对高于 1× 的倍速进行风控检测并可能清空进度，日常挂机强烈建议保持默认 `1×` 并开启「后台挂机」。详见 [刷课与挂机指南](docs/autostudy-guide.md)。
+- **遇到问题或有功能建议如何反馈？**
+  可在本仓库提交 [Issue 反馈](https://github.com/drip7boi/daniao-xuexitong-assistant/issues/new/choose)，或直接点击助手面板底部「联系作者」。如果这份文档或工具帮到了你，欢迎右上角点个 **Star** 收藏防走丢。
 
 ---
 
