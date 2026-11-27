@@ -1,6 +1,6 @@
 # 学习通 1× 稳妥刷课、后台挂机与 AI 答题指南
 
-> 返回 [仓库首页](../README.md) · 查看 [官网使用指南](https://xxt.491746.xyz/docs/learningtong-guide.html?utm_source=github&utm_medium=docs)
+> 返回 [仓库首页](../README.md) · 查看 [官网使用指南](https://xxt.491746.xyz/docs/learningtong-guide.html?utm_source=github&utm_medium=docs) · [视频切屏暂停排查指南](https://xxt.491746.xyz/docs/video-pause-guide.html?utm_source=github&utm_medium=docs)
 
 本指南介绍大鸟学习通助手在超星学习通 / 尔雅网页端的核心刷课与 AI 答题用法，帮助你在尽量稳妥的前提下减少重复操作。
 
@@ -15,6 +15,7 @@
 ### 2. 后台挂机与最小化保活
 - 开启「后台挂机」后，你可以切换到其他标签页、聊天窗口或最小化浏览器，视频和文档任务点不会因为切出窗口而自动暂停。
 - 完成后会自动切换至下一个任务点与下一章节。
+- 如果遇到切换标签页后视频依然暂停或进度中断，可按 [官网视频切屏暂停与浏览器防休眠排查指南](https://xxt.491746.xyz/docs/video-pause-guide.html?utm_source=github&utm_medium=docs) 逐项检查 Edge/Chrome 休眠白名单与课程防切窗设置。
 
 ### 3. 刷课过程中如何暂停与恢复？
 - **暂停**：在「大鸟学习中心」顶栏点击 **「停止刷课」**，或在悬浮面板点击 **「停止刷课，看原页面」**。暂停后可在当前标签页自由切换章节或返回课程首页。

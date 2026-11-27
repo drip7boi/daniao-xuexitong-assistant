@@ -124,8 +124,8 @@
 
 - **装好后没看到大鸟面板？**
   请确认处于学习通课程或章节页面并刷新一次；如同时安装了其他刷课脚本请先关闭避免冲突。完整步骤见 [安装与排障指南](docs/edge-install-faq.md) 或 [官网 Edge 排障页](https://xxt.491746.xyz/docs/edge.html?utm_source=github&utm_medium=readme#troubleshooting)。
-- **为什么建议默认保持 1× 挂机？**
-  超星学习通会对高于 1× 的倍速进行风控检测并可能清空进度，日常挂机强烈建议保持默认 `1×` 并开启「后台挂机」。详见 [刷课与挂机指南](docs/autostudy-guide.md)。
+- **为什么建议默认保持 1× 挂机？切屏就暂停怎么办？**
+  超星学习通会对高于 1× 的倍速进行风控检测并可能清空进度，日常挂机强烈建议保持默认 `1×` 并开启「后台挂机」。详见 [刷课与挂机指南](docs/autostudy-guide.md) 或 [官网视频切屏暂停排查页](https://xxt.491746.xyz/docs/video-pause-guide.html?utm_source=github&utm_medium=readme)。
 - **遇到问题或有功能建议如何反馈？**
   可在本仓库提交 [Issue 反馈](https://github.com/drip7boi/daniao-xuexitong-assistant/issues/new/choose)，或直接点击助手面板底部「联系作者」。如果这份文档或工具帮到了你，欢迎右上角点个 **Star** 收藏防走丢。
 
