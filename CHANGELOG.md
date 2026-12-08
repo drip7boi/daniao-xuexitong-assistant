@@ -4,6 +4,13 @@
 
 ## 2026-12
 
+### [v7.5.0](https://github.com/drip7boi/daniao-xuexitong-assistant/releases/tag/v7.5.0) · 工作台、作业提醒与诊断更新
+
+- 大鸟工作台和小浮窗整理课程、队列、课件和复习卷入口，临期作业通过扩展工具栏提醒。
+- 改进 AI 答题开关、积分不足确认和测验翻页衔接，统一账号与积分状态等提示文案。
+- 修复切换学习通账号时的初始化误报。诊断区分常见业务拦截，并记录扩展后台请求的响应头、响应体和超时阶段。
+- GitHub Release 提供 Chrome、Edge、Firefox ZIP 和主用户脚本，正文附 SHA-256。商店与脚本站版本以各平台为准。
+
 ### [v7.2](https://github.com/drip7boi/daniao-xuexitong-assistant/releases/tag/v7.2) · 课程队列与课件下载更新
 
 - 课程队列进入暂未支持的知识点专题页后，发起跳转的标签页会等待 20 秒再确认。若仍停在该页，助手记录跳过原因并继续下一门；末门跳过后正常结束。
