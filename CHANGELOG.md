@@ -4,6 +4,13 @@
 
 ## 2026-12
 
+### [v7.6.0](https://github.com/drip7boi/daniao-xuexitong-assistant/releases/tag/v7.6.0) · 课程封面与复习出卷修复
+
+- 工作台「课件资料」和「作业与测验」的课程筛选显示课程封面，缺图时显示课程名首字。
+- 复习出卷修复部分测验的题干和选项乱码，预览及导出使用同一份还原后的文字。
+- 判断题的「对」「错」选项不再出现在解析里。未读取到已公布答案时，显示「答案未公布」。
+- GitHub Release 提供 Chrome、Edge、Firefox ZIP、用户脚本和 SHA-256 校验表。商店和脚本站版本以各平台为准。
+
 ### [v7.5.0](https://github.com/drip7boi/daniao-xuexitong-assistant/releases/tag/v7.5.0) · 工作台、作业提醒与诊断更新
 
 - 大鸟工作台和小浮窗整理课程、队列、课件和复习卷入口，临期作业通过扩展工具栏提醒。
