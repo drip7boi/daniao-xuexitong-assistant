@@ -22,12 +22,12 @@
 
 ## 快速安装（1 分钟开箱即用）
 
-**[下载 v7.6.0 离线包和用户脚本](https://github.com/drip7boi/daniao-xuexitong-assistant/releases/tag/v7.6.0)**。Chrome 选 `-mv3.zip`，Edge 选 `-edge.zip`，解压后在扩展管理页加载包含 `manifest.json` 的目录。油猴或脚本猫用户选 `chaoxing-deepseek-assistant.user.js`。Firefox ZIP 用于临时加载，日常安装请用下方 Firefox 商店入口。
+**[下载 v7.6.1 离线包和用户脚本](https://github.com/drip7boi/daniao-xuexitong-assistant/releases/tag/v7.6.1)**。Chrome 选 `-mv3.zip`，Edge 选 `-edge.zip`，解压后在扩展管理页加载包含 `manifest.json` 的目录。油猴或脚本猫用户选 `chaoxing-deepseek-assistant.user.js`。Firefox ZIP 用于临时加载，日常安装请用下方 Firefox 商店入口。
 
 Release 提供四个安装文件和校验表。下载 `SHA256SUMS.txt`，可用仓库中的 Node.js 工具核对下载文件。将最后一个参数换成实际文件路径。
 
 ```sh
-node tools/verify-download.js "下载目录/SHA256SUMS.txt" "下载目录/daniao-xuexitong-v7.6.0-edge.zip"
+node tools/verify-download.js "下载目录/SHA256SUMS.txt" "下载目录/daniao-xuexitong-v7.6.1-edge.zip"
 ```
 
 > 仅支持电脑版 **Edge / Chrome / Firefox** 及脚本管理器（脚本猫 / 篡改猴），**暂不支持手机或 iPad**。四渠道功能一致，同一学习通账号积分互通。
