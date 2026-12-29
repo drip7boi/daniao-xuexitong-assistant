@@ -6,7 +6,7 @@
 <a href="https://microsoftedge.microsoft.com/addons/detail/dhkohkpeengjjfjinjfehhpbjcmmgbli"><img src="assets\portal\install-0.svg" width="144" alt="从Edge 商店安装"></a> <a href="https://chromewebstore.google.com/detail/pgipkhiooppbcieklphpgigddlbbbgdp"><img src="assets\portal\install-1.svg" width="144" alt="从Chrome 商店安装"></a> <a href="https://addons.mozilla.org/zh-CN/firefox/addon/daniao-xuexitong/"><img src="assets\portal\install-2.svg" width="144" alt="从Firefox 商店安装"></a> <a href="https://scriptcat.org/zh-CN/script-show-page/8814"><img src="assets\portal\install-3.svg" width="144" alt="从脚本猫安装"></a>
 </p>
 <p align="center">
-<a href="https://github.com/drip7boi/daniao-xuexitong-assistant/releases/latest">离线下载</a> · <a href="https://xxt.491746.xyz/docs/?utm_source=github&utm_medium=readme">安装教程</a> · <a href="CHANGELOG.md">更新记录</a> · <a href="https://github.com/drip7boi/daniao-xuexitong-assistant/issues/new/choose">反馈问题</a>
+<a href="https://xxt.491746.xyz/docs/?utm_source=github&utm_medium=readme">安装教程</a> · <a href="CHANGELOG.md">更新记录</a> · <a href="https://github.com/drip7boi/daniao-xuexitong-assistant/issues/new/choose">反馈问题</a>
 </p>
 
 <p align="center">
@@ -25,23 +25,6 @@
 3. **需要答题时再开启 AI**，可以只填不交，核对答案和解析后再提交。
 
 图文教程　[Edge](https://xxt.491746.xyz/docs/edge.html?utm_source=github&utm_medium=readme)　[Chrome](https://xxt.491746.xyz/docs/chrome.html?utm_source=github&utm_medium=readme)　[Firefox](https://xxt.491746.xyz/docs/firefox.html?utm_source=github&utm_medium=readme)　[脚本猫与篡改猴](https://xxt.491746.xyz/docs/learningtong-guide.html?utm_source=github&utm_medium=readme)
-
-<details>
-<summary><strong>商店打不开？下载离线包并校验文件</strong></summary>
-
-打开 [最新公开版](https://github.com/drip7boi/daniao-xuexitong-assistant/releases/latest)，在 Assets 中选择对应文件。
-
-- **Edge** 选 `-edge.zip`，**Chrome** 选 `-mv3.zip`。解压后在扩展管理页打开开发者模式，加载包含 `manifest.json` 的文件夹。
-- **Firefox** 的 ZIP 只适合临时加载，日常使用推荐从商店安装。
-- **脚本猫或篡改猴** 选 `.user.js` 文件，用脚本管理器安装。
-
-如需校验，请同时下载同一版本的 `SHA256SUMS.txt`。在本仓库目录用 Node.js 运行以下命令，把两个路径换成实际下载路径。
-
-```sh
-node tools/verify-download.js "下载目录/SHA256SUMS.txt" "下载目录/daniao-xuexitong-v8.1.1-edge.zip"
-```
-
-</details>
 
 ## 功能与操作示例
 
@@ -106,4 +89,4 @@ DeepSeek 支持文字题和图片题。开启「显示答案解析」可查看�
 
 使用 AI 时，题目内容会发送至助手服务生成答案与解析。[查看隐私政策](https://xxt.491746.xyz/docs/drip-learning-helper-privacy.html?utm_source=github&utm_medium=readme)。请遵守学校与平台规定，助手不保证成绩或通过率。
 
-本仓库仅用于产品介绍、下载、更新记录与反馈，不含产品源码。软件及界面设计保留所有权利，未经授权禁止二次开发、换壳打包或商业分发。
+本仓库仅用于产品介绍、官方安装入口、更新记录与反馈，不含产品源码。软件及界面设计保留所有权利，未经授权禁止二次开发、换壳打包或商业分发。
